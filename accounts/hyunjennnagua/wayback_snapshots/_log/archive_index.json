@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T13:15:22",
+  "last_updated": "2026-12-08T13:15:40",
   "html": {
     "https://web.archive.org/web/20260319042015if_/https://twitter.com/hyunjennnagua/status/2034485075203559660": {
       "status": "done",
@@ -2453,13 +2453,13 @@
       "last_updated": "2026-07-12T19:09:01"
     },
     "https://pbs.twimg.com/profile_images/2047913417026256896/nhgiZEyi_normal.jpg": {
-      "status": "failed",
+      "status": "failed_all",
       "referenced_by": [
         "20260428105848_twitter_com_hyunjennnagua_status_2049080888571437200.json"
       ],
-      "last_updated": "2026-10-09T08:55:21",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260428105848if_/https://pbs.twimg.com/profile_images/2047913417026256896/nhgiZEyi_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f68c9b6e810>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 14
+      "last_updated": "2026-12-08T13:15:40",
+      "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20260428105848if_/https://pbs.twimg.com/profile_images/2047913417026256896/nhgiZEyi_normal.jpg",
+      "miss_count": 15
     },
     "https://pbs.twimg.com/profile_images/2040974004794916864/MDffMkBI_normal.jpg": {
       "status": "failed_all",
@@ -4157,7 +4157,7 @@
       "last_updated": "2026-07-12T19:09:01"
     },
     "20260428105848_twitter_com_hyunjennnagua_status_2049080888571437200.json": {
-      "status": "failed",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -4167,7 +4167,7 @@
           "https://pbs.twimg.com/profile_images/2041515741804134400/mLOJpvT8_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-08T13:15:21",
+      "last_updated": "2026-12-08T13:15:40",
       "miss_count": 14
     },
     "20260429053516_twitter_com_hyunjennnagua_status_2049361857409110048.json": {
